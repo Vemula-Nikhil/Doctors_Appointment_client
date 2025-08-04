@@ -1,0 +1,73 @@
+.landing-page-container{
+    min-height: 100vh;
+    padding: 0px 16px 0px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.doctors-list-heading{
+    text-align: center;
+    font-family: 'calibri';
+    font-size: 42px;
+    color: black;
+    font-weight: 600;
+}
+
+.doctors-ul-container{
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.search-container{
+    height: 32px;
+    width: 250px;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.search-button{
+    border: none;
+    background-color: aliceblue;
+}
+
+.search-icon{
+    height: 20px;
+    width: 20px;
+}
+
+.search-input{
+    width: 200px;
+    font-family: 'calibri';
+    font-size: 16px;
+    color: black;
+    background-color: aliceblue;
+    border: none;
+    cursor: pointer;
+    outline: none;
+}
+
+@media (min-width: 767px){
+    .landing-page-container{
+        padding: 0px 26px 0px 26px;
+    }
+    .doctors-list-heading{
+        font-size: 46px;
+    }
+    .search-container{
+        width: 350px;
+        height: 36px;
+    }
+}

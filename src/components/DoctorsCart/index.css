@@ -1,0 +1,43 @@
+
+.doctors-list{
+    width: 300px;
+    height: 400px;
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    padding-top: 16px;
+    margin: 0px 10px 10px 0px;
+    cursor: pointer;
+}
+
+.resposive-list{
+    width: 250px;
+    height: 300px;
+    text-decoration: none;
+}
+
+.doctors-image{
+    width: 250px;
+    height: 250px;
+    border-radius: 8px;
+}
+
+.name{
+    font-family: 'calibri';
+    font-size: 22px;
+    color: black;
+    font-weight: 600;
+    align-self: flex-start;
+}
+
+.specialization{
+    font-family: 'calibri';
+    font-size: 18px;
+    color: black;
+    font-weight: 500;
+    align-self: flex-start;
+}
